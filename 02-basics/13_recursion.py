@@ -4,20 +4,21 @@
 
 """
 - When a function call itself until it reaches a base condition then it is called recursion.
-
-Recursion Types :
-    - Head recursion
-    - Tail recursion
 """
 
-# example
-count = 1
-def greet():
-    global count
-    if count == 5:
+# print 1 to 5
+def functions(n):
+    if n == 0:
         return
-    print("hello world")
-    count += 1
-    greet()
+    functions(n-1)
+    print(n)
 
-greet()
+functions(n=5)
+
+# factorial of a given number
+def factorial(n):
+
+    if n == 0 or n == 1:
+        return 1
+    return n * factorial(n-1)
+print(factorial(5))
