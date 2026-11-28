@@ -219,3 +219,18 @@ print(example2())
 print(e)
 
 # ==================================================================================================================================== #
+""" Lambda function """
+
+# example 1
+func1 = lambda x : x + 10
+print(func1(12))
+
+# example 2 -> with arguements
+func2 = lambda *args: sum(args)
+print(func2(1, 2, 3))
+
+# example 3
+func3 = lambda **kargs: print(kargs["name"])
+func3(name = "Alex")
+
+# example 4
