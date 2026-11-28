@@ -218,6 +218,8 @@ def example2():
 print(example2())
 print(e)
 
+
+
 # ==================================================================================================================================== #
 """ Lambda function """
 
@@ -232,5 +234,3 @@ print(func2(1, 2, 3))
 # example 3
 func3 = lambda **kargs: print(kargs["name"])
 func3(name = "Alex")
-
-# example 4
