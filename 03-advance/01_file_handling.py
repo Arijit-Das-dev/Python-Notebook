@@ -9,13 +9,13 @@ Types of files :
     
     Text file       - [.txt, .docx, .log]
     Binary files    - [.mp4, .jpeg, .mov, .png]
-
+    
 MODES :
         'r'     <- opening and reading a file content
-        'w'     <- write a file content
+        'w'     <- for writting some content into a file by truncating the previous content from that file.
         'x'     <- creates a file and writes into that file
-        'a'     <- append some content into that file
-        'b'     <- binary mode
+        'a'     <- append some content into that file at the end
+        'b'     <- for openning a binary file
         '+'     <- open a disk file for updating [reading and writing]
 """
 
