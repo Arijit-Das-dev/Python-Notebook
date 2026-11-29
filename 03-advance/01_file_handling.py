@@ -9,7 +9,7 @@ Types of files :
     
     Text file       - [.txt, .docx, .log]
     Binary files    - [.mp4, .jpeg, .mov, .png]
-    
+
 MODES :
         'r'     <- opening and reading a file content
         'w'     <- for writting some content into a file by truncating the previous content from that file.
@@ -23,9 +23,11 @@ MODES :
 # "r" mode is used for reading a data.
 # file which is going to be read have to exit first or it will throw an error.
 
-f = open(file="text_file.txt", mode="r")
+f = open(file="examples/demo_text.txt", mode="r")
 data = f.read()     # readig the data
 print(data)         # printing the data
 f.close()           # closing the file
 
 
+# Mode = write / "w"
+# "w" mode is used for writting into a file
