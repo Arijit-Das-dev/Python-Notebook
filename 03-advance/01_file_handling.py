@@ -29,18 +29,57 @@ For opening :
                     newline: str | None = None,
                     closefd: bool = True,
                     opener: _Opener | None = None
-                )
+)
 """
 
 # Mode = read / "r"
 # "r" mode is used for reading a data.
 # file which is going to be read have to exit first or it will throw an error.
+"""
+ensures if file exists or not
+            |
+prints all the file content
+            |
+closed the file
+"""
 
-f = open(file="examples/demo_text.txt", mode="r")
-data = f.read()     # readig the data
-print(data)         # printing the data
-f.close()           # closing the file
+file1 = open(file="examples/demo_text.txt", mode="r")
+data1 = file1.read()        # readig the data
+print(data1)                # printing the data
+file1.close()               # closing the file
 
 
 # Mode = write / "w"
-# "w" mode is used for writting into a file
+# "w" mode is used for writting into a file by truncating the previous content.
+# first ensures that the file exists then write into that file by truncating the previous content.
+"""
+check if file exists or not
+            |
+removes the previous file content
+            |
+write new content into that file
+"""
+
+file2 = open(file="examples/demo_text.txt", mode="w")
+data2 = file2.write("Focus on hitting each key cleanly without looking down at your keyboard.")
+file2.close()
+
+
+# Mode = append / "a"
+# "a" mode is used for appending content into a file by creating the file first
+"""
+creates the file
+        |
+append content into that file
+        |
+close the file
+"""
+
+file3 = open(file="examples/demo_text.txt", mode="a")
+data3 = file3.write("""The quick brown fox jumps over the lazy dog near the quiet river.
+        Typing accurately requires steady rhythm, proper posture, and consistent daily practice.
+        Focus on hitting each key cleanly without looking down at your keyboard.
+        Speed will naturally improve once your fingers build reliable muscle memory.
+        Keep your wrists relaxed and take short breaks to prevent hand fatigue."""
+        )
+file3.close()
