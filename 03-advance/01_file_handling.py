@@ -17,6 +17,19 @@ MODES :
         'a'     <- append some content into that file at the end
         'b'     <- for openning a binary file
         '+'     <- open a disk file for updating [reading and writing]
+
+For opening :
+        # we use this function
+        (function) def open(
+                    file: FileDescriptorOrPath,
+                    mode: OpenTextMode = "r",
+                    buffering: int = -1,
+                    encoding: str | None = None,
+                    errors: str | None = None,
+                    newline: str | None = None,
+                    closefd: bool = True,
+                    opener: _Opener | None = None
+                )
 """
 
 # Mode = read / "r"
