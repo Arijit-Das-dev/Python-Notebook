@@ -9,6 +9,14 @@ Types of files :
     
     Text file       - [.txt, .docx, .log]
     Binary files    - [.mp4, .jpeg, .mov, .png]
+
+MODES :
+        'r'     <- opening and reading a file content
+        'w'     <- write a file content
+        'x'     <- creates a file and writes into that file
+        'a'     <- append some content into that file
+        'b'     <- binary mode
+        '+'     <- open a disk file for updating [reading and writing]
 """
 
 # Mode = read / "r"
@@ -19,4 +27,5 @@ f = open(file="text_file.txt", mode="r")
 data = f.read()     # readig the data
 print(data)         # printing the data
 f.close()           # closing the file
+
 
