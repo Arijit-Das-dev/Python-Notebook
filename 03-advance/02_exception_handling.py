@@ -10,7 +10,8 @@ Types of Errors :
     - ZeroDivisionError     <- can not divide by zero
     - IndexError            <- Index out of range
     - KeyError              <- key is missing in dictionary
-
+    - FileNotFoundError     <- File does not exits
+    - 
 """
 
 # Basic syntax
@@ -67,3 +68,29 @@ try:
 
 except KeyError as k:
     print(k)
+
+
+# FileNotFoundError
+try:
+    with open("file.txt", "r") as f:
+        data = f.read()
+        print(data)
+        f.close()
+except FileNotFoundError as fileError:
+    print(fileError)
+
+
+# you can create your own exception by inheriting from Exception
+class BalanceError(Exception):
+    pass
+
+def withdraw(amount):
+    balance = 5000
+    if amount > balance:
+        raise BalanceError("Dont have sufficient balance.")
+    return
+
+try:
+    print(withdraw(6000))
+except BalanceError as b:
+    print(b)
