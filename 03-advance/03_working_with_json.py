@@ -28,6 +28,11 @@ Example :
     "name":"Alex,
     "age":23
 }
+
+Rule to create Json:
+- Always use {}
+- Always use ""
+- Always use : ,
 """
 
 # LOAD
