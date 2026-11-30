@@ -29,3 +29,14 @@ Example :
     "age":23
 }
 """
+
+# example
+import json
+
+data = '{"key1":"value1", "key2":"value2"}'
+print(data)
+print(type(data))
+
+newData = json.loads(data)
+print(newData)
+print(type(newData))
