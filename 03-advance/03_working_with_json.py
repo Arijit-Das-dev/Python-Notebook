@@ -30,13 +30,26 @@ Example :
 }
 """
 
-# example
+# LOAD
 import json
 
 data = '{"key1":"value1", "key2":"value2"}'
 print(data)
 print(type(data))
 
+# parsing the data
 newData = json.loads(data)
 print(newData)
 print(type(newData))
+
+
+# DUMP
+data2 = {
+    "model":"gpt",
+    "temparature":0.5,
+    "message":"Hello, How can i help you today ?",
+    "is_active":True
+}
+dataComp = json.dumps(data2)
+print(data2)
+print(type(data2))
