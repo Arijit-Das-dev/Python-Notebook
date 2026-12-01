@@ -58,3 +58,14 @@ data2 = {
 dataComp = json.dumps(data2)
 print(data2)
 print(type(data2))
+
+
+# reading json files
+with open("memory.json", "r") as file:
+    data = json.load(file)
+    print(data)
+    file.close()
+
+# appending data to json file
+with open("memory.json", "a") as file:
+    json.dump(data)
